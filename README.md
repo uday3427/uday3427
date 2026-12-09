@@ -1,19 +1,16 @@
 
-<!-- ================= PROFILE HEADER ================= -->
-<div align="center">
-  <img src="profile-banner.png" width="100%" />
-</div>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172A,50:5427A8,100:00D4FF&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20%7C%20AWS%20%7C%20DEVOPS%20%7C%20DEVELOPER&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:512DA8,100:00D4FF&height=220&section=header&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%7C%20CLOUD%20%7C%20AWS%20%7C%20DEVOPS&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=MCA+Student;Aspiring+Cloud+%26+AWS+Engineer;Aspiring+DevOps+Engineer;Python+%7C+Java+%7C+C+%7C+C%2B%2B;Turning+Ideas+Into+Code" />
+# 👋 Hello, I'm Uday Chaudhari
 
-<br/>
+### 💻 Full Stack Developer | MCA Student | Cloud & DevOps Enthusiast
 
-**Building skills. Creating projects. Exploring technology.**
+**Turning Ideas Into Powerful Web Experiences 🚀**
 
 [![GitHub](https://img.shields.io/badge/GitHub-uday3427-181717?style=for-the-badge&logo=github)](https://github.com/uday3427)
+[![Profile Views](https://komarev.com/ghpvc/?username=uday3427&style=for-the-badge&color=blueviolet)](https://github.com/uday3427)
 
 </div>
 
@@ -21,13 +18,13 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hello! I'm **Uday Chaudhari**, an MCA student and aspiring Cloud / AWS Engineer and DevOps Engineer.
+Hello! I'm **Uday Chaudhari**, an MCA student and aspiring Full Stack Developer, Cloud / AWS Engineer and DevOps Engineer.
 
-I'm passionate about cloud infrastructure, automation, programming, data analytics and modern technologies.
+I'm passionate about programming, cloud infrastructure, automation, data analytics and modern technologies.
 
 - 🎓 Master of Computer Applications (MCA) – Pursuing
 - ☁️ Learning and exploring AWS Cloud Services
-- ⚙️ Interested in DevOps and automation
+- ⚙️ Interested in DevOps and Automation
 - 💻 Programming with Python, Java, C and C++
 - 🌐 Exploring HTML and Web Development
 - 📊 Exploring Power BI and Data Analytics
@@ -36,57 +33,80 @@ I'm passionate about cloud infrastructure, automation, programming, data analyti
 
 ---
 
-## ⚡ TECHNICAL SKILLS & TECHNOLOGIES
-
-### ☁️ CLOUD COMPUTING & AWS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws" height="65"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=9D50FF&text_color=FFFFFF"/>
 
-**AWS Services**
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=uday3427&theme=tokyonight&hide_border=true&background=050816&ring=9D50FF&fire=00D4FF&currStreakLabel=00D4FF"/>
 
-`IAM` `AWS CLI` `EC2` `EBS` `AMI` `ELB` `Auto Scaling`
-
-`S3` `RDS` `DynamoDB` `Lambda` `CloudFormation`
-
-`Route 53` `CloudFront` `VPC` `Amplify` `ECS` `EKS`
-
-`Billing & Organizations`
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday3427&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF"/>
 
 </div>
 
-### ⚙️ DEVOPS & AUTOMATION
+---
+
+## 🔥 CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,docker,jenkins,maven,terraform,grafana" height="60"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=uday3427&bg_color=050816&color=00D4FF&line=9D50FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY" width="100%"/>
 
 </div>
 
+---
+
+## ⭐ SKILLS & TECHNOLOGIES
+
+### 💻 Programming Languages & Web
+
 <div align="center">
 
-`Git` `Docker` `Jenkins` `Maven` `Terraform` `Grafana`
-
-`Build Pipelines` `Code Review` `Unit Testing` `Code Coverage`
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html&theme=dark" />
 
 </div>
 
-### 💻 PROGRAMMING & WEB DEVELOPMENT
+### ☁️ Cloud Computing & AWS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css" height="65"/>
+<img src="https://skillicons.dev/icons?i=aws&theme=dark"/>
 
 </div>
 
-### 📊 DATA & ANALYTICS
+**AWS Services:**
+
+AWS IAM • AWS CLI • EC2 • EBS • AMI • ELB • Auto Scaling • S3 • RDS • DynamoDB • Lambda • CloudFormation • Route 53 • CloudFront • VPC • Amplify • ECS • EKS • Billing & Organizations
+
+### ⚙️ DevOps & Automation
 
 <div align="center">
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-6A5ACD?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=git,docker,jenkins,terraform,grafana,maven&theme=dark"/>
+
+</div>
+
+**Tools & Concepts:**
+
+- Git & GitHub
+- Docker
+- Jenkins
+- Maven
+- Terraform
+- Grafana
+- Build Pipelines
+- Code Review
+- Unit Testing
+- Code Coverage
+
+### 📊 Data Analytics
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Microsoft%20Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-Analysis-8A2BE2?style=for-the-badge"/>
 
 </div>
 
@@ -94,30 +114,38 @@ I'm passionate about cloud infrastructure, automation, programming, data analyti
 
 ## 🚀 FEATURED PROJECTS
 
-### 01. AWS Load Balancer Handling
+### 1. ☁️ AWS Load Balancer Handling
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-orange?style=flat-square)
-![ELB](https://img.shields.io/badge/Elastic_Load_Balancing-blue?style=flat-square)
-![Auto Scaling](https://img.shields.io/badge/Auto_Scaling-green?style=flat-square)
+<img src="https://img.shields.io/badge/AWS-Cloud%20Project-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 
-Designed a cloud infrastructure project focused on distributing incoming traffic across backend resources using AWS services.
+**Project Overview:**
 
-**Key Features**
-- Traffic distribution across backend resources
-- Health-based routing
-- Auto Scaling integration
-- SSL/TLS offloading
+A cloud infrastructure project focused on distributing incoming traffic across backend resources using AWS Elastic Load Balancing and Auto Scaling.
+
+**Key Features:**
+- Traffic distribution across backend resources.
+- Health-based routing.
+- Auto Scaling integration.
+- SSL/TLS offloading.
 
 **Technologies:** AWS Elastic Load Balancing, Auto Scaling, SSL/TLS.
 
 🔗 [View AWS Project Repository](https://github.com/uday3427/AWS-Project)
 
-### 02. AI Attendance System
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-purple?style=flat-square)
+### 2. 🤖 AI Attendance System
 
-An additional project listed in my professional resume.
+<img src="https://img.shields.io/badge/Project-AI%20Attendance%20System-8A2BE2?style=for-the-badge"/>
+
+**Project Overview:**
+
+An AI-based attendance management project listed in my professional resume.
+
+**Project Focus:**
+- Attendance management.
+- AI-based project development.
+- Application development.
 
 ---
 
@@ -125,7 +153,7 @@ An additional project listed in my professional resume.
 
 | Qualification | Details |
 |---|---|
-| Master of Computer Applications | Pursuing |
+| MCA | Pursuing |
 | B.Sc. Computer Science | 71.41% – 2025 |
 | Higher Secondary Certificate | 74.1% |
 | Secondary School Certificate | 75.40% |
@@ -134,11 +162,11 @@ An additional project listed in my professional resume.
 
 ## 📜 CERTIFICATIONS & TRAINING
 
-- Deloitte Australia – Data Analytics Job Simulation
+- Deloitte Australia – Data Analytics Job Simulation (Forage)
 - Microsoft Power BI – Self Learning
-- 30 Days Power BI Micro Course
+- 50 Days Power BI Micro Course
 - 50 Days Python Micro Course
-- Microsoft Excel – Beginners to Advanced
+- Microsoft Excel Beginners to Advanced
 - Data Analysis with Python
 
 ---
@@ -164,33 +192,6 @@ Institute of Management & Research, Jalgaon
 - Jenkins and Maven
 - Terraform and Grafana
 - Build Pipelines and Testing
-- Programming and Data Analytics
-
----
-
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday3427&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=uday3427&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/7B61FF/uday3427" width="95%" alt="GitHub Contribution Graph"/>
-
-</div>
 
 ---
 
@@ -198,9 +199,13 @@ Institute of Management & Research, Jalgaon
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uday3427)
+<a href="https://github.com/uday3427">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=uday3427&style=for-the-badge&color=blueviolet)](https://github.com/uday3427)
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
@@ -208,10 +213,10 @@ Institute of Management & Research, Jalgaon
 
 <div align="center">
 
-### 💜 DREAM BIG. CODE BETTER. BUILD BIGGER.
+### 💜 DREAM BIG. CODE BIGGER. BUILD BIGGER.
 
-**Open to Learning · Exploring Cloud · Building the Future**
+**Open Source • Build • Innovate • Grow**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:5427A8,100:10172A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:512DA8,100:00D4FF&height=120&section=footer"/>
 
 </div>
