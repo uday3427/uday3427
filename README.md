@@ -1,6 +1,8 @@
 
 <!-- ================= PROFILE HEADER ================= -->
-
+<div align="center">
+  <img src="profile-banner.png" width="100%" />
+</div>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172A,50:5427A8,100:00D4FF&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20%7C%20AWS%20%7C%20DEVOPS%20%7C%20DEVELOPER&descAlignY=58&descSize=16" width="100%"/>
