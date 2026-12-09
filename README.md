@@ -1,225 +1,179 @@
-<div align="center">
-  <img src="banner.png" width="100%" />
-</div>
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:512DA8,100:00D4FF&height=220&section=header&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%7C%20CLOUD%20%7C%20AWS%20%7C%20DEVOPS&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
+# 👋 Hi, I'm Uday Chaudhari
 
-# 👋 Hello, I'm Uday Chaudhari
+<h2 align="center">☁️ AWS CLOUD | 📊 DATA ANALYTICS | ⚙️ DEVOPS</h2>
 
-### 💻 Full Stack Developer | MCA Student | Cloud & DevOps Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00CFFF&center=true&vCenter=true&width=650&lines=AWS+Cloud+Engineer;Data+Analytics+Enthusiast;DevOps+Engineer;MCA+Student;Always+Learning+and+Building" />
+</p>
 
-**Turning Ideas Into Powerful Web Experiences 🚀**
-
-
-
-[![Profile Views](https://komarev.com/ghpvc/?username=uday3427&style=for-the-badge&color=blueviolet)](https://github.com/uday3427)
-
-</div>
+<p align="center">
+  <i>Turning Technology, Cloud and Data into Real-World Solutions 🚀</i>
+</p>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 🙋‍♂️ About Me
 
-Hello! I'm **Uday Chaudhari**, an MCA student and aspiring Full Stack Developer, Cloud / AWS Engineer and DevOps Engineer.
-
-I'm passionate about programming, cloud infrastructure, automation, data analytics and modern technologies.
+I'm **Uday Chaudhari**, an MCA student interested in AWS Cloud, Data Analytics and DevOps.
 
 - 🎓 Master of Computer Applications (MCA) – Pursuing
-- ☁️ Learning and exploring AWS Cloud Services
-- ⚙️ Interested in DevOps and Automation
-- 💻 Programming with Python, Java, C and C++
-- 🌐 Exploring HTML and Web Development
-- 📊 Exploring Power BI and Data Analytics
-- 🏆 2nd Rank in C++ Programming Competition – IT FESTA 2026
-- 🌱 Always learning and building new skills
+- ☁️ Interested in AWS Cloud Services
+- 📊 Interested in Data Analytics and Business Intelligence
+- ⚙️ Learning DevOps and Automation
+- 🐍 Python, Core Java, C and C++
+- 🏆 2nd Rank – C++ Programming Competition, IT FESTA 2026
 
 ---
 
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=9D50FF&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=uday3427&theme=tokyonight&hide_border=true&background=050816&ring=9D50FF&fire=00D4FF&currStreakLabel=00D4FF"/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday3427&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF"/>
-
-</div>
-
----
-
-## 🔥 CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=uday3427&bg_color=050816&color=00D4FF&line=9D50FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY" width="100%"/>
-
-</div>
-
----
-
-## ⭐ SKILLS & TECHNOLOGIES
-
-### 💻 Programming Languages & Web
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html&theme=dark" />
-
-</div>
+## 🛠️ Technical Skills
 
 ### ☁️ Cloud Computing & AWS
 
-<div align="center">
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=aws&theme=dark"/>
+`IAM` `AWS CLI` `EC2` `EBS` `AMI` `ELB` `Auto Scaling` `S3` `RDS` `DynamoDB` `Lambda` `CloudFormation` `Route 53` `CloudFront` `VPC` `Billing & Organizations` `Amplify` `ECS` `EKS`
 
-</div>
+### ⚙️ DevOps & Tools
 
-**AWS Services:**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-AWS IAM • AWS CLI • EC2 • EBS • AMI • ELB • Auto Scaling • S3 • RDS • DynamoDB • Lambda • CloudFormation • Route 53 • CloudFront • VPC • Amplify • ECS • EKS • Billing & Organizations
+`Git` `Docker` `Jenkins` `Maven` `Terraform` `Grafana` `Build Pipelines` `Code Review` `Unit Testing` `Code Coverage`
 
-### ⚙️ DevOps & Automation
+### 📊 Data & Analytics
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=git,docker,jenkins,terraform,grafana,maven&theme=dark"/>
+`Advanced Excel` `Power BI` `Data Analysis with Python`
 
-</div>
+### 💻 Programming
 
-**Tools & Concepts:**
-
-- Git & GitHub
-- Docker
-- Jenkins
-- Maven
-- Terraform
-- Grafana
-- Build Pipelines
-- Code Review
-- Unit Testing
-- Code Coverage
-
-### 📊 Data Analytics
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Microsoft%20Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-Analysis-8A2BE2?style=for-the-badge"/>
-
-</div>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🚀 Projects
 
-### 1. ☁️ AWS Load Balancer Handling
+### 1. AWS Load Balancer Handling
 
-<img src="https://img.shields.io/badge/AWS-Cloud%20Project-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+**Technologies:** AWS ELB, Auto Scaling, Health-based Routing, SSL/TLS
 
-**Project Overview:**
-
-A cloud infrastructure project focused on distributing incoming traffic across backend resources using AWS Elastic Load Balancing and Auto Scaling.
-
-**Key Features:**
-- Traffic distribution across backend resources.
-- Health-based routing.
-- Auto Scaling integration.
+- Distributed incoming traffic across backend resources.
+- Health-based routing concepts.
+- Auto Scaling concepts.
 - SSL/TLS offloading.
 
-**Technologies:** AWS Elastic Load Balancing, Auto Scaling, SSL/TLS.
+📄 [View Project Documentation](https://github.com/uday3427/AWS-Project/blob/main/AWS%20Loadbalancer%20Handling%20Project.pdf)
 
-🔗 [View AWS Project Repository](https://github.com/uday3427/AWS-Project)
+### 2. AI Attendance System
 
----
-
-### 2. 🤖 AI Attendance System
-
-<img src="https://img.shields.io/badge/Project-AI%20Attendance%20System-8A2BE2?style=for-the-badge"/>
-
-**Project Overview:**
-
-An AI-based attendance management project listed in my professional resume.
-
-**Project Focus:**
-- Attendance management.
-- AI-based project development.
-- Application development.
+Academic project listed in my resume.
 
 ---
 
-## 🎓 EDUCATION
+## 💼 Internship Experience
+
+**Java Technologies Intern**
+
+DITS Company India Pvt. Ltd.
+
+📅 1 June 2026 – 15 July 2026
+
+- Gained practical exposure to Java Technologies.
+- Strengthened technical and professional skills.
+
+---
+
+## 🎓 Education
 
 | Qualification | Details |
 |---|---|
 | MCA | Pursuing |
-| B.Sc. Computer Science | 71.41% – 2025 |
-| Higher Secondary Certificate | 74.1% |
-| Secondary School Certificate | 75.40% |
+| B.Sc. Computer Science | 70.41% – 2025 |
+| HSC | 74.17% |
+| SSC | 75.40% |
 
 ---
 
-## 📜 CERTIFICATIONS & TRAINING
+## 📜 Certifications & Training
 
-- Deloitte Australia – Data Analytics Job Simulation (Forage)
-- Microsoft Power BI – Self Learning
-- 50 Days Power BI Micro Course
-- 50 Days Python Micro Course
-- Microsoft Excel Beginners to Advanced
+- Deloitte Australia – Data Analytics Job Simulation (Forage) – June 2026
+- Microsoft Power BI – SkillCourse – July 2026
+- 30 Days Power BI Micro Course – SkillCourse – July 2026
+- 30 Days Python Micro Course – SkillCourse – July 2026
+- Microsoft Excel Beginners to Advance – SkillCourse – July 2026
 - Data Analysis with Python
+- AI Canvas Prompt-to-Image Competition – Participation Certificate – February 2026
 
 ---
 
-## 🏆 ACHIEVEMENTS & RECOGNITION
+## 🏆 Achievements
 
 🥈 **2nd Rank – C++ Programming Competition**
 
-Institute of Management & Research (IMR College)
+IT FESTA 2026 – Institute of Management & Research, Jalgaon.
 
-🎨 **AI Canvas Prompt-to-Image Competition**
-
-Institute of Management & Research, Jalgaon
+🎨 Participated in AI Canvas Prompt-to-Image Competition 2026.
 
 ---
 
-## 📚 RELEVANT COURSEWORK
+## 📚 Relevant Coursework
 
-- Cloud Computing – Full Course
-- DevOps Engineering – Full Course
-- AWS Services and Infrastructure
+- Cloud Computing
+- DevOps Engineering
+- AWS Services
 - Git and Docker
 - Jenkins and Maven
-- Terraform and Grafana
-- Build Pipelines and Testing
+- Terraform
+- Build Pipelines
+- Testing and Grafana
 
 ---
 
-## 🤝 LET'S CONNECT
+## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=uday3427&theme=tokyonight&hide_border=true" />
+</p>
 
-<a href="https://github.com/uday3427">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday3427&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-### 💜 DREAM BIG. CODE BIGGER. BUILD BIGGER.
+<p align="center">
+  <a href="https://www.instagram.com/mr_ch_3427/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 
-**Open Source • Build • Innovate • Grow**
+  <a href="https://www.linkedin.com/in/uday-chaudhari-b10393342" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:512DA8,100:00D4FF&height=120&section=footer"/>
+  <a href="https://wa.me/917823040148" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>
 
-</div>
+<p align="center">
+  📧 <a href="mailto:udayc1319@gmail.com">udayc1319@gmail.com</a>
+</p>
+
+---
+
+<h3 align="center">☁️ CLOUD | 📊 DATA | ⚙️ DEVOPS</h3>
+<h4 align="center">Dream Big. Learn Daily. Build Something Amazing! 🚀</h4>
