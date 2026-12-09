@@ -1,31 +1,15 @@
 
-<!-- ================================================= -->
-<!--       UDAY CHAUDHARI - ANIMATED GITHUB PROFILE     -->
-<!-- ================================================= -->
+<!-- ================================================== -->
+<!-- UDAY CHAUDHARI | AWS CLOUD | DATA ANALYTICS | DEVOPS -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED NEON BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:075985,55:0891B2,80:4F46E5,100:020617&height=230&section=header&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=AWS%20CLOUD%20%7C%20DATA%20ANALYTICS%20%7C%20DEVOPS&descSize=18&descAlignY=60" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:075985,55:0891B2,80:4F46E5,100:020617&height=240&section=header&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=☁%20AWS%20CLOUD%20%20%7C%20%20📊%20DATA%20ANALYTICS%20%20%7C%20%20⚙%20DEVOPS&descSize=17&descAlignY=59" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=25&duration=2200&pause=900&color=22D3EE&center=true&vCenter=true&width=750&height=55&lines=✦+U+D+A+Y+✦+C+H+A+U+D+H+A+R+I+✦;☁️+AWS+CLOUD+ENTHUSIAST;📊+DATA+ANALYTICS+EXPLORER;⚙️+DEVOPS+%26+AUTOMATION;🚀+DREAM+BIG.+BUILD+BIGGER." />
 
-<!-- MULTIPLE ANIMATED NAME SYMBOLS -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=27&duration=1800&pause=600&color=22D3EE&center=true&vCenter=true&width=750&height=60&lines=✦+U+ D+ A+ Y+✦+C+H+A+U+D+H+A+R+I+✦;⚡+U+D+A+Y+✦+C+H+A+U+D+H+A+R+I+⚡;☁️+AWS+%7C+📊+DATA+%7C+⚙️+DEVOPS;🚀+DREAM+BIG.+BUILD+BIG." />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Cloud+Computing+Enthusiast;Data+Analytics+Explorer;DevOps+%26+Automation+Learner;MCA+Student+%7C+Future+Cloud+Professional" />
-
-<!-- SOCIAL BADGES -->
-
-<a href="https://github.com/uday3427">
-<img src="https://img.shields.io/badge/GITHUB-UDAY3427-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/mr_ch_3427/">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/uday-chaudhari-b10393342">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=35&lines=MCA+STUDENT+%7C+FUTURE+CLOUD+PROFESSIONAL;LEARN+DAILY+%7C+BUILD+REAL+WORLD+SOLUTIONS" />
 
 <br/>
 
@@ -35,225 +19,275 @@
 
 ---
 
-<!-- ABOUT ME -->
+<!-- ================= ABOUT ME ================= -->
 
-<div align="center">
-
-# ⚡ 👨‍💻 ABOUT ME 👨‍💻 ⚡
-
-### ✨ UDAY CHAUDHARI ✨
-
-**☁️ AWS CLOUD | 📊 DATA ANALYTICS | ⚙️ DEVOPS**
-
-*Dream Big • Learn Daily • Build Something Amazing 🚀*
-
-</div>
+<h2 align="center">⚡ 👨‍💻 ABOUT ME 👨‍💻 ⚡</h2>
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h1>☁️</h1>
-<b>AWS CLOUD</b>
-<br/>Cloud Infrastructure
+<td width="58%" valign="middle">
+
+<h2>👋 Hi, I'm Uday Chaudhari!</h2>
+
+<h3>🎓 MCA Student | Future Cloud Professional</h3>
+
+<p>
+I am an MCA student passionate about exploring
+<b>AWS Cloud, Data Analytics and DevOps</b>.
+I enjoy learning technologies, solving problems
+and building practical technical solutions.
+</p>
+
+### 🚀 What I'm Exploring
+
+- ☁️ AWS Cloud & Infrastructure
+- 📊 Data Analytics & Power BI
+- ⚙️ DevOps & Automation
+- 🐍 Python Programming
+- 💻 Core Java, C and C++
+- 📈 Advanced Excel
+
+### 🏆 Achievement
+
+- 🥈 2nd Rank – C++ Programming Competition
+- 🎯 IT FESTA 2026 – IMR College
+
+<p><i>Dream Big • Learn Daily • Build Something Amazing 🚀</i></p>
+
 </td>
-<td align="center" width="33%">
-<h1>📊</h1>
-<b>DATA ANALYTICS</b>
-<br/>Data & Visualization
-</td>
-<td align="center" width="33%">
-<h1>⚙️</h1>
-<b>DEVOPS</b>
-<br/>Automation & Tools
+
+<td width="42%" align="center" valign="middle">
+
+<img src="./assets/uday-ultra-hd-animated-slow.gif"
+     width="100%"
+     alt="Uday Chaudhari Animated Developer"/>
+
+<br/>
+
+<b>☁️ CLOUD • 📊 DATA • ⚙️ DEVOPS</b>
+
 </td>
 </tr>
 </table>
 
-Hello! I'm **Uday Chaudhari**, an MCA student passionate about exploring AWS Cloud, Data Analytics and DevOps.
+---
 
-- 🎓 MCA Student – Pursuing
-- ☁️ Learning AWS Cloud Services
-- 📊 Exploring Data Analytics and Power BI
-- ⚙️ Interested in DevOps and Automation
-- 🐍 Python, Java, C and C++
-- 🏆 2nd Rank – C++ Programming Competition, IT FESTA 2026
+<!-- ================= TECH INTERESTS ================= -->
+
+<h2 align="center">🚀 ⚡ MY TECH INTERESTS ⚡ 🚀</h2>
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+
+<h1>☁️</h1>
+
+### AWS CLOUD
+
+Cloud Infrastructure
+
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+</td>
+
+<td align="center" width="33%">
+
+<h1>📊</h1>
+
+### DATA ANALYTICS
+
+Data & Visualization
+
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+</td>
+
+<td align="center" width="33%">
+
+<h1>⚙️</h1>
+
+### DEVOPS
+
+Automation & Tools
+
+<img src="https://img.shields.io/badge/DEVOPS-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-<!-- TECHNICAL SKILLS -->
+<!-- ================= TECHNICAL SKILLS ================= -->
 
-<div align="center">
+<h2 align="center">🛠️ ⚡ TECHNICAL SKILLS ⚡ 🛠️</h2>
 
-# 🛠️ ⚡ TECHNICAL SKILLS ⚡ 🛠️
-
-*Technologies I Learn & Explore*
-
-</div>
+<p align="center"><i>Technologies I Learn & Explore</i></p>
 
 ### ☁️ AWS CLOUD & INFRASTRUCTURE
 
-<div align="center">
-
+<p align="center">
 <img src="https://skillicons.dev/icons?i=aws" height="75"/>
+</p>
 
-<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white"/>
-<img src="https://img.shields.io/badge/RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white"/>
-
-</div>
-
-`IAM` `AWS CLI` `EC2` `EBS` `AMI` `ELB` `Auto Scaling` `S3` `RDS` `DynamoDB` `Lambda` `CloudFormation` `Route 53` `CloudFront` `VPC` `Amplify` `ECS` `EKS`
+<p align="center">
+<img src="https://img.shields.io/badge/IAM-232F3E?style=flat-square"/>
+<img src="https://img.shields.io/badge/AWS_CLI-232F3E?style=flat-square"/>
+<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/EBS-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/AMI-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/ELB-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/Auto_Scaling-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/S3-569A31?style=flat-square"/>
+<img src="https://img.shields.io/badge/RDS-527FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/CloudFormation-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/VPC-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/Amplify-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/ECS-FF9900?style=flat-square"/>
+<img src="https://img.shields.io/badge/EKS-FF9900?style=flat-square"/>
+</p>
 
 ### ⚙️ DEVOPS & AUTOMATION
 
-<div align="center">
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,docker,jenkins,terraform,maven,grafana"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,docker,jenkins,terraform,maven,grafana" />
-
-</div>
-
-<div align="center">
-
+<p align="center">
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/JENKINS-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
 <img src="https://img.shields.io/badge/TERRAFORM-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
+</p>
 
-</div>
-
-`Git` `Docker` `Jenkins` `Maven` `Terraform` `Grafana` `Build Pipelines` `Code Review` `Unit Testing` `Code Coverage`
+<p align="center">
+`Git` `Docker` `Jenkins` `Maven` `Terraform` `Grafana`
+<br/>
+`Build Pipelines` `Code Review` `Unit Testing` `Code Coverage`
+</p>
 
 ### 📊 DATA ANALYTICS
 
-<div align="center">
-
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python" height="65"/>
-<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/ADVANCED%20EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/ADVANCED_EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-</div>
-
+<p align="center">
 `Python` `Power BI` `Advanced Excel` `Data Analysis with Python`
+</p>
 
 ### 💻 PROGRAMMING
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html" />
-
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html"/>
+</p>
 
 ---
 
-<!-- PROJECTS -->
+<!-- ================= PROJECTS ================= -->
 
-<div align="center">
-
-# 🚀 🔥 FEATURED PROJECTS 🔥 🚀
-
-*Turning Ideas Into Real-World Solutions*
-
-</div>
+<h2 align="center">🚀 🔥 FEATURED PROJECTS 🔥 🚀</h2>
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-<div align="center">
+<h3 align="center">☁️ PROJECT 01</h3>
 
-### ☁️ PROJECT 01
+<h3 align="center">AWS Load Balancer Handling</h3>
 
-<img src="https://img.shields.io/badge/AWS-CLOUD%20PROJECT-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<p align="center">
+<img src="https://img.shields.io/badge/AWS-CLOUD_PROJECT-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
 
-### AWS Load Balancer Handling
-
-</div>
-
-**🛠️ Technologies**
+**🛠️ Technologies & Concepts**
 
 - AWS Elastic Load Balancing
 - Auto Scaling
 - Health-Based Routing
-- SSL/TLS
+- SSL/TLS Offloading
 
-**🎯 Key Concepts**
+**🎯 Project Highlights**
 
-- Traffic distribution
-- Backend resource management
-- Health checks
-- SSL/TLS offloading
+- Distribution of incoming traffic across backend resources.
+- Health-based routing concepts.
+- Auto Scaling concepts.
+- SSL/TLS offloading.
 
-<div align="center">
-
+<p align="center">
 <a href="https://github.com/uday3427/AWS-Project/blob/main/AWS%20Loadbalancer%20Handling%20Project.pdf">
-<img src="https://img.shields.io/badge/📄_VIEW_DOCUMENTATION-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT_DOCUMENTATION-0EA5E9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
-
-</div>
+</p>
 
 </td>
 
 <td width="50%" valign="top">
 
-<div align="center">
+<h3 align="center">🤖 PROJECT 02</h3>
 
-### 🤖 PROJECT 02
+<h3 align="center">AI Attendance System</h3>
 
-<img src="https://img.shields.io/badge/AI-ACADEMIC%20PROJECT-8B5CF6?style=for-the-badge"/>
+<p align="center">
+<img src="https://img.shields.io/badge/AI-ACADEMIC_PROJECT-8B5CF6?style=for-the-badge"/>
+</p>
 
-### AI Attendance System
+**💡 Project Information**
 
-</div>
+AI Attendance System is an academic project listed in my resume.
 
-**💡 Project Overview**
-
-Academic project listed in my resume.
-
-**🎯 Domain**
+**🎯 Project Domain**
 
 - Artificial Intelligence
 - Attendance System
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-<!-- GITHUB REPOSITORIES -->
+<!-- ================= REPOSITORIES ================= -->
+
+<h2 align="center">📂 🌟 MY GITHUB REPOSITORIES 🌟 📂</h2>
+
+<p align="center">
+Explore my code, projects and technical experiments.
+</p>
 
 <div align="center">
 
-# 📂 🌟 MY GITHUB REPOSITORIES 🌟 📂
-
-*Explore My Code • Projects • Experiments*
-
 <a href="https://github.com/uday3427?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/uday3427/AWS-Project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=uday3427&repo=AWS-Project&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=uday3427&repo=AWS-Project&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
 
 ---
 
-<!-- INTERNSHIP -->
+<!-- ================= INTERNSHIP ================= -->
 
-<div align="center">
-
-# 💼 🏢 INTERNSHIP EXPERIENCE 🏢 💼
-
-</div>
+<h2 align="center">💼 🏢 INTERNSHIP EXPERIENCE 🏢 💼</h2>
 
 <table>
 <tr>
-<td align="center" width="15%">
+<td width="15%" align="center">
 <h1>💼</h1>
 </td>
 <td>
@@ -264,7 +298,7 @@ Academic project listed in my resume.
 
 📅 1 June 2026 – 15 July 2026
 
-- Practical exposure to Java Technologies.
+- Gained practical exposure to Java Technologies.
 - Strengthened technical and professional skills.
 
 </td>
@@ -273,58 +307,63 @@ Academic project listed in my resume.
 
 ---
 
-<!-- EDUCATION -->
+<!-- ================= EDUCATION ================= -->
 
-<div align="center">
-
-# 🎓 📚 EDUCATION JOURNEY 📚 🎓
-
-*Learning • Growing • Achieving*
-
-</div>
+<h2 align="center">🎓 📚 EDUCATION JOURNEY 📚 🎓</h2>
 
 <table>
 <tr>
-<td align="center">🎓</td>
+<td align="center" width="12%">
+<h1>🎓</h1>
+</td>
 <td>
 
-**MASTER OF COMPUTER APPLICATIONS (MCA)**
+### Master of Computer Applications (MCA)
 
-<sub>Currently Pursuing</sub>
-
-<img src="https://img.shields.io/badge/STATUS-PURSUING-0EA5E9?style=flat-square"/>
+**Status:** Pursuing
 
 </td>
 </tr>
+
 <tr>
-<td align="center">💻</td>
+<td align="center">
+<h1>💻</h1>
+</td>
 <td>
 
-**B.Sc. COMPUTER SCIENCE**
+### Bachelor of Science (B.Sc.)
 
-<sub>Completed – 2025</sub>
+**Specialization:** Computer Science
 
-<img src="https://img.shields.io/badge/RESULT-70.41%25-16A34A?style=flat-square"/>
+**Year:** 2025
+
+**Percentage:** 70.41%
 
 </td>
 </tr>
+
 <tr>
-<td align="center">📚</td>
+<td align="center">
+<h1>📘</h1>
+</td>
 <td>
 
-**HIGHER SECONDARY CERTIFICATE (HSC)**
+### Higher Secondary Certificate (HSC)
 
-<img src="https://img.shields.io/badge/RESULT-74.17%25-16A34A?style=flat-square"/>
+**Percentage:** 74.17%
 
 </td>
 </tr>
+
 <tr>
-<td align="center">🏫</td>
+<td align="center">
+<h1>🏫</h1>
+</td>
 <td>
 
-**SECONDARY SCHOOL CERTIFICATE (SSC)**
+### Secondary School Certificate (SSC)
 
-<img src="https://img.shields.io/badge/RESULT-75.40%25-16A34A?style=flat-square"/>
+**Percentage:** 75.40%
 
 </td>
 </tr>
@@ -332,73 +371,137 @@ Academic project listed in my resume.
 
 ---
 
-<!-- CERTIFICATIONS -->
+<!-- ================= CERTIFICATIONS ================= -->
 
-<div align="center">
+<h2 align="center">📜 🏅 CERTIFICATIONS & TRAINING 🏅 📜</h2>
 
-# 📜 🏅 CERTIFICATIONS & TRAINING 🏅 📜
+<table>
+<tr>
+<td align="center">📊</td>
+<td>
 
-</div>
+**Deloitte Australia – Data Analytics Job Simulation**
 
-| 🏅 Certification | 📅 Details |
-|---|---|
-| 📊 Deloitte Australia Data Analytics Job Simulation | Forage – June 2026 |
-| 📈 Microsoft Power BI | SkillCourse – July 2026 |
-| 📊 30 Days Power BI Micro Course | July 2026 |
-| 🐍 30 Days Python Micro Course | July 2026 |
-| 📗 Microsoft Excel Beginners to Advance | July 2026 |
-| 📉 Data Analysis with Python | Listed in resume |
-| 🎨 AI Canvas Prompt-to-Image Competition | Participation Certificate – February 2026 |
+Forage | June 2026
+
+</td>
+</tr>
+
+<tr>
+<td align="center">📈</td>
+<td>
+
+**Microsoft Power BI (Self Learning)**
+
+SkillCourse | July 2026
+
+</td>
+</tr>
+
+<tr>
+<td align="center">📊</td>
+<td>
+
+**30 Days Power BI Micro Course**
+
+SkillCourse | July 2026
+
+</td>
+</tr>
+
+<tr>
+<td align="center">🐍</td>
+<td>
+
+**30 Days Python Micro Course**
+
+SkillCourse | July 2026
+
+</td>
+</tr>
+
+<tr>
+<td align="center">📗</td>
+<td>
+
+**Microsoft Excel Beginners to Advance**
+
+SkillCourse | July 2026
+
+</td>
+</tr>
+
+<tr>
+<td align="center">📉</td>
+<td>
+
+**Data Analysis with Python**
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ACHIEVEMENTS -->
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<h2 align="center">🏆 🥇 ACHIEVEMENTS 🥇 🏆</h2>
 
 <div align="center">
-
-# 🏆 🥇 ACHIEVEMENTS 🥇 🏆
 
 <img src="https://img.shields.io/badge/🥈_2ND_RANK-C%2B%2B_PROGRAMMING_COMPETITION-F59E0B?style=for-the-badge"/>
 
 ### IT FESTA 2026
 
-**Institute of Management & Research, Jalgaon**
+Institute of Management & Research, Jalgaon
 
 <br/>
 
-<img src="https://img.shields.io/badge/🎨_PARTICIPANT-AI_CANVAS_2026-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🎨_PARTICIPANT-AI_CANVAS_PROMPT_TO_IMAGE_2026-8B5CF6?style=for-the-badge"/>
+
+**AI Canvas Prompt-to-Image Competition**
+
+Institute of Management & Research, Jalgaon
 
 </div>
 
 ---
 
-<!-- GITHUB ANALYTICS -->
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">📈 ⚡ GITHUB ANALYTICS ⚡ 📈</h2>
+
+<p align="center">
+<i>My Coding Journey & GitHub Activity</i>
+</p>
 
 <div align="center">
-
-# 📈 ⚡ GITHUB ANALYTICS ⚡ 📈
-
-*My Coding Journey & GitHub Activity*
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=uday3427&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
 <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uday3427&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=uday3427&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
 ---
 
-<!-- CONNECT -->
+<!-- ================= LET'S CONNECT ================= -->
+
+<h2 align="center">🤝 🌐 LET'S CONNECT 🌐 🤝</h2>
+
+<p align="center">
+<i>Let's Learn • Collaborate • Grow Together</i>
+</p>
 
 <div align="center">
-
-# 🤝 🌐 LET'S CONNECT 🌐 🤝
-
-*Let's Learn • Collaborate • Grow Together*
 
 <a href="https://www.instagram.com/mr_ch_3427/">
 <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
@@ -408,12 +511,14 @@ Academic project listed in my resume.
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://wa.me/YOURNUMBER">
+<a href="https://wa.me/917823040148">
 <img src="https://img.shields.io/badge/WHATSAPP-MESSAGE-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
+<br/><br/>
+
 <a href="mailto:udayc1319@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -424,15 +529,15 @@ Academic project listed in my resume.
 
 ---
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=☁️+CLOUD+%7C+📊+DATA+%7C+⚙️+DEVOPS;🚀+DREAM+BIG.+CODE+BIGGER.;✨+KEEP+LEARNING.+KEEP+BUILDING." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=55&lines=☁️+CLOUD+%7C+📊+DATA+%7C+⚙️+DEVOPS;🚀+DREAM+BIG.+CODE+BIGGER.;✨+KEEP+LEARNING.+KEEP+BUILDING." />
 
-### ⚡ CODE • CREATE • INNOVATE • REPEAT ⚡
+<h3>⚡ CODE • CREATE • INNOVATE • REPEAT ⚡</h3>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,75:0891B2,100:4F46E5&height=150&section=footer&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,75:0891B2,100:4F46E5&height=130&section=footer&animation=fadeIn"/>
 
 **© Uday Chaudhari | Built with Passion ❤️**
 
