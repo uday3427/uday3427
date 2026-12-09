@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="banner.png" width="100%" />
+</div>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:512DA8,100:00D4FF&height=220&section=header&text=UDAY%20CHAUDHARI&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20%7C%20CLOUD%20%7C%20AWS%20%7C%20DEVOPS&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
