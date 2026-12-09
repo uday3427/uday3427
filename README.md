@@ -8,6 +8,7 @@
 ### 💻 Full Stack Developer | MCA Student | Cloud & DevOps Enthusiast
 
 **Turning Ideas Into Powerful Web Experiences 🚀**
+https://github-readme-stats.vercel.app/api?username=uday3427&show_icons=true
 
 [![GitHub](https://img.shields.io/badge/GitHub-uday3427-181717?style=for-the-badge&logo=github)](https://github.com/uday3427)
 [![Profile Views](https://komarev.com/ghpvc/?username=uday3427&style=for-the-badge&color=blueviolet)](https://github.com/uday3427)
