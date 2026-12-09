@@ -58,10 +58,9 @@ and building practical technical solutions.
 
 <td width="42%" align="center" valign="middle">
 
-<img src="./assets/uday-ultra-hd-animated-slow.gif"
+<img src="./uday-ultra-hd-animated-slow.gif.gif"
      width="100%"
-     alt="Uday Chaudhari Animated Developer"/>
-
+     alt="Uday Chaudhari Animated Character"/>
 <br/>
 
 <b>☁️ CLOUD • 📊 DATA • ⚙️ DEVOPS</b>
